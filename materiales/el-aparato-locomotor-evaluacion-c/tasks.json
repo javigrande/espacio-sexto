@@ -1,0 +1,185 @@
+[
+  {
+    "n": 1,
+    "type": "match",
+    "title": "Estructuras y función",
+    "prompt": "Relaciona cada estructura del aparato locomotor con la función que le corresponde.",
+    "pairs": [
+      ["Tendón", "Une el músculo al hueso"],
+      ["Ligamento", "Une huesos y estabiliza articulaciones"],
+      ["Cartílago", "Es flexible y se encuentra en la oreja, la nariz y extremos de huesos largos"],
+      ["Articulación", "Es la unión entre dos o más huesos"]
+    ],
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 2,
+    "type": "sequence",
+    "title": "Movimiento del antebrazo",
+    "prompt": "Ordena correctamente este proceso cuando doblamos el codo para levantar el antebrazo.",
+    "items": [
+      "El bíceps se contrae",
+      "El tríceps se relaja",
+      "Los tendones tiran de los huesos implicados",
+      "El codo se dobla y el antebrazo se eleva"
+    ],
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 3,
+    "type": "choice",
+    "title": "Tejido cartilaginoso",
+    "prompt": "¿En qué opción aparecen estructuras donde podemos encontrar tejido cartilaginoso según las páginas estudiadas?",
+    "options": [
+      "Oreja, nariz y extremos de huesos largos",
+      "Cráneo, costillas y clavícula",
+      "Tendones, ligamentos y músculos",
+      "Corazón, estómago y pulmones"
+    ],
+    "correct": 0,
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 4,
+    "type": "multi",
+    "title": "Tendones y ligamentos",
+    "prompt": "Selecciona TODAS las afirmaciones correctas.",
+    "options": [
+      "Los tendones unen músculos y huesos",
+      "Los ligamentos ayudan a estabilizar las articulaciones",
+      "Los ligamentos son generalmente poco elásticos y pueden desgarrarse si se alargan demasiado",
+      "Los tendones forman parte del sistema nervioso",
+      "Los ligamentos sirven para contraer los músculos"
+    ],
+    "correct": [0,1,2],
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 5,
+    "type": "fill",
+    "title": "Huecos clave",
+    "prompt": "Completa correctamente la información sobre el sistema esquelético.",
+    "sentence": "Los huesos se unen en las ________, que pueden ser móviles, ________ o fijas.",
+    "answers": ["articulaciones", "semimóviles"],
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 6,
+    "type": "dropdown",
+    "title": "Clasificación rápida",
+    "prompt": "Elige la opción correcta en cada caso.",
+    "rows": [
+      {
+        "text": "La escápula es un hueso",
+        "options": ["largo", "corto", "plano"],
+        "answer": "plano"
+      },
+      {
+        "text": "Las vértebras se consideran huesos",
+        "options": ["largos", "cortos", "planos"],
+        "answer": "cortos"
+      },
+      {
+        "text": "La tibia es un hueso",
+        "options": ["largo", "corto", "plano"],
+        "answer": "largo"
+      }
+    ],
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 7,
+    "type": "drag",
+    "title": "Arrastra y clasifica",
+    "prompt": "Arrastra cada elemento al grupo correcto.",
+    "targets": ["Huesos largos", "Huesos planos", "Huesos cortos"],
+    "items": [
+      ["Húmero", "Huesos largos"],
+      ["Radio", "Huesos largos"],
+      ["Escápula", "Huesos planos"],
+      ["Huesos del cráneo", "Huesos planos"],
+      ["Vértebra", "Huesos cortos"]
+    ],
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 8,
+    "type": "imagechoice",
+    "title": "Identificación de huesos · 1",
+    "prompt": "Observa la imagen y señala qué hueso está marcado.",
+    "image": "assets/clavicula.png",
+    "options": ["Costilla", "Clavícula", "Omóplato", "Mandíbula"],
+    "correct": 1,
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 9,
+    "type": "imagechoice",
+    "title": "Identificación de huesos · 2",
+    "prompt": "Observa la imagen y señala qué hueso está marcado.",
+    "image": "assets/tibia.png",
+    "options": ["Rótula", "Peroné", "Tibia", "Cúbito"],
+    "correct": 2,
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 10,
+    "type": "imagechoice",
+    "title": "Identificación de músculos · 1",
+    "prompt": "Observa la imagen y señala qué músculo está marcado.",
+    "image": "assets/gemelo.png",
+    "options": ["Gemelo", "Abdominal", "Deltoides", "Pectoral"],
+    "correct": 0,
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 11,
+    "type": "imagechoice",
+    "title": "Identificación de músculos · 2",
+    "prompt": "Observa la imagen y señala qué músculo está marcado.",
+    "image": "assets/triceps.png",
+    "options": ["Tríceps", "Trapecio", "Bíceps", "Cuádriceps"],
+    "correct": 0,
+    "points": 0.6363636363636364
+  },
+  {
+    "n": 12,
+    "type": "open",
+    "title": "Desarrollo 1 · Sistema esquelético",
+    "prompt": "Explica de forma breve qué es el sistema esquelético y nombra las dos partes que lo forman.",
+    "rubric": "0,75 puntos: indica que el sistema esquelético sostiene y da forma al cuerpo, protege órganos internos y está formado por huesos y articulaciones.",
+    "idealAnswer": "El sistema esquelético sostiene y da forma al cuerpo, protege órganos internos y está formado por los huesos y las articulaciones.",
+    "minChars": 65,
+    "points": 0.75
+  },
+  {
+    "n": 13,
+    "type": "open",
+    "title": "Desarrollo 2 · Los músculos",
+    "prompt": "Explica qué hacen los músculos y cómo participan en el movimiento del cuerpo.",
+    "rubric": "0,75 puntos: explica que los músculos permiten mover el esqueleto y que, al contraerse, tiran de los huesos mediante los tendones.",
+    "idealAnswer": "Los músculos permiten mover el esqueleto. Cuando se contraen, tiran de los huesos por medio de los tendones y así se produce el movimiento.",
+    "minChars": 70,
+    "points": 0.75
+  },
+  {
+    "n": 14,
+    "type": "open",
+    "title": "Desarrollo 3 · Articulaciones",
+    "prompt": "Explica qué son las articulaciones y escribe un ejemplo de articulación móvil, otro de semimóvil y otro de fija.",
+    "rubric": "0,75 puntos: define las articulaciones como uniones entre huesos y aporta ejemplos válidos: rodilla (móvil), vértebras (semimóvil) y suturas del cráneo (fija).",
+    "idealAnswer": "Las articulaciones son las uniones entre los huesos. Un ejemplo de articulación móvil es la rodilla, de semimóvil las vértebras y de fija las suturas del cráneo.",
+    "minChars": 80,
+    "points": 0.75
+  },
+  {
+    "n": 15,
+    "type": "open",
+    "title": "Desarrollo 4 · Lesiones y cuidado",
+    "prompt": "Explica qué es la tendinitis o una rotura muscular y escribe una medida sencilla para prevenir este tipo de lesiones.",
+    "rubric": "0,75 puntos: define correctamente una de las lesiones (tendinitis o rotura muscular) y propone una medida de prevención como estirar, practicar deporte de forma adecuada o evitar esfuerzos bruscos.",
+    "idealAnswer": "La tendinitis es la inflamación de un tendón y una rotura muscular afecta a las fibras del músculo. Para prevenirlas conviene estirar y practicar actividad física de forma adecuada.",
+    "minChars": 75,
+    "points": 0.75
+  }
+]
