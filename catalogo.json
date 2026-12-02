@@ -1,5 +1,17 @@
 [
   {
+    "titulo": "Operacion Economía",
+    "descripcion": "",
+    "materia": "CCSS",
+    "tipo": "Actividad",
+    "icono": "🎯",
+    "tiempo": "10 min",
+    "destacado": false,
+    "visible": true,
+    "fecha": "2026-12-02",
+    "archivo": "materiales/operacion-economia.html"
+  },
+  {
     "descripcion": "",
     "materia": "CCNN",
     "tiempo": "15 min",
