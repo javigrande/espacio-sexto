@@ -1,5 +1,16 @@
 [
   {
+    "descripcion": "",
+    "materia": "CCNN",
+    "tiempo": "15 min",
+    "fecha": "2026-12-02",
+    "titulo": "HEMATOPOLIS ESCAPE ROOM",
+    "tipo": "Repaso",
+    "icono": "🧪",
+    "archivo": "materiales/hematopolis-escape-room-simplificado-6ep-espacio6/index.html",
+    "destacado": false
+  },
+  {
     "titulo": "Operacion Economía",
     "descripcion": "",
     "materia": "CCSS",
