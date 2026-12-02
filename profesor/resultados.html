@@ -416,6 +416,8 @@ async function openDetail(x){
     }
 
     eventList.innerHTML=parts.join("");
+    const pub=document.createElement("section");pub.className="manual-review";
+    eventList.append(pub); setupPublication(pub,x.id);
   }catch(e){
     eventList.textContent="No se pudo cargar el detalle: "+(e.message||e);
   }
@@ -514,6 +516,15 @@ async function saveManualCorrection(button){
   }
 }
 
+async function setupPublication(host,id){
+  const call=async(action,details=false)=>{const r=await fetch(WORKER_URL+"/api/result-publication",{method:"POST",headers:{"X-Teacher-Key":KEY,"Content-Type":"application/json"},body:JSON.stringify({id,action,details})});const d=await r.json();if(!r.ok||!d.ok)throw Error(d.error||"Error");return d;};
+  const title=document.createElement("h3");title.textContent="Publicación al alumno";host.append(title);
+  const status=document.createElement("p");status.textContent="Consultando…";host.append(status);
+  const label=document.createElement("label"),check=document.createElement("input");check.type="checkbox";label.append(check,document.createTextNode(" Permitir revisar sus respuestas"));host.append(label);
+  const btn=(text,action)=>{const b=document.createElement("button");b.type="button";b.className="btn btn-primary";b.style.margin="8px 8px 0 0";b.textContent=text;b.onclick=async()=>{if(action==="pin"&&!confirm("¿Generar un nuevo PIN privado? Invalidará el anterior y cerrará las sesiones de consulta del alumno."))return;b.disabled=true;try{const d=await call(action,check.checked);if(action==="pin"){prompt("Entrega este PIN solo a este alumno. No se volverá a mostrar.",d.pin);}else status.textContent=d.published?"Publicado · instantánea guardada":"No publicado";}catch(e){status.textContent=e.message;}finally{b.disabled=false;}};host.append(b);return b;};
+  const buttons=[btn("Publicar / actualizar nota","publish"),btn("Retirar publicación","hide"),btn("Generar PIN privado","pin")];buttons.forEach(b=>b.disabled=true);
+  try{const d=await call("status");status.textContent=d.published?"Publicado · "+new Date(d.date).toLocaleString("es-ES"):"No publicado";buttons.forEach(b=>b.disabled=false);}catch(e){status.textContent=e.message;}
+}
 function closeModal(){modal.classList.add("hidden")}
 
 function exportCSV(){
