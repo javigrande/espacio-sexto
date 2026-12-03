@@ -1,6 +1,17 @@
 [
   {
     "descripcion": "",
+    "materia": "Lengua",
+    "tiempo": "15 min",
+    "fecha": "2026-12-03",
+    "titulo": "PRONOMBRIX EL ARCHIVO DE LAS PERSONAS Espacio6 · Práctica",
+    "tipo": "Repaso",
+    "icono": "🧪",
+    "archivo": "materiales/pronombrix-el-archivo-de-las-personas/index.html",
+    "destacado": false
+  },
+  {
+    "descripcion": "",
     "materia": "CCNN",
     "tiempo": "15 min",
     "fecha": "2026-12-02",
