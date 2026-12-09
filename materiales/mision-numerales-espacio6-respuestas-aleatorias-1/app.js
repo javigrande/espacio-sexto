@@ -11,8 +11,8 @@ async function init(){
  $("#total").textContent=Q.length;
  if(mode==="evaluation") $("#identity").classList.remove("hidden"); else startQuiz();
 }
-function startEvaluation(){
- const v=window.ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);
+async function startEvaluation(){
+ const v=await window.ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);
  $("#identityMsg").textContent="";
  if(!v.ok){$("#identityMsg").textContent=v.error;return}
  studentCode=v.code;group=v.group;$("#identity").classList.add("hidden");startQuiz();

@@ -5,7 +5,7 @@ const ACTIVITY_TITLE="Locomotor Arena · Huesos, músculos, articulaciones y ten
 const $=s=>document.querySelector(s);
 let Q=[],mode="practice",idx=0,answers=[],started=null,studentCode="",group="",xp=0,combo=0,bestCombo=0;
 async function init(){Q=await fetch("questions.json").then(r=>r.json());mode=document.body.dataset.mode||"practice";$("#total").textContent=Q.length;if(mode==="evaluation")$("#identity").classList.remove("hidden");else startQuiz()}
-function startEvaluation(){const v=window.ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);$("#identityMsg").textContent="";if(!v.ok){$("#identityMsg").textContent=v.error;return}studentCode=v.code;group=v.group;$("#identity").classList.add("hidden");startQuiz()}
+async function startEvaluation(){const v=await window.ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);$("#identityMsg").textContent="";if(!v.ok){$("#identityMsg").textContent=v.error;return}studentCode=v.code;group=v.group;$("#identity").classList.add("hidden");startQuiz()}
 function startQuiz(){started=new Date().toISOString();$("#quiz").classList.remove("hidden");render()}
 function render(){const q=Q[idx];$("#mission").textContent=q.m;$("#qnum").textContent=idx+1;$("#bar").style.width=(idx/Q.length*100)+"%";$("#question").textContent=q.q;$("#options").innerHTML="";$("#next").disabled=true;$("#feedback").textContent="";
 q.o.forEach((t,i)=>{const b=document.createElement("button");b.className="opt";b.textContent=String.fromCharCode(65+i)+". "+t;b.onclick=()=>choose(i);$("#options").appendChild(b)});hud()}

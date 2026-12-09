@@ -9,8 +9,8 @@ async function init(){
   Q=await fetch("questions.json").then(r=>r.json());
   $("#total").textContent=Q.length;
 }
-function startEvaluation(){
-  const r=window.ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);
+async function startEvaluation(){
+  const r=await window.ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);
   $("#identityMsg").textContent="";
   if(!r.ok){$("#identityMsg").textContent=r.error;return}
   studentCode=r.code;group=r.group;startedAt=new Date().toISOString();

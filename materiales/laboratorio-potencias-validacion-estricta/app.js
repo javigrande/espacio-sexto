@@ -6,9 +6,9 @@ const $=s=>document.querySelector(s);const mode=document.body.dataset.mode;
 let questions=[],idx=0,correct=0,answered=0,xp=0,combo=0,comboBest=0,startedAtIso=null,events=[],studentCode="",group="",locked=false;
 async function loadQuestions(){try{const r=await fetch("questions.json",{cache:"no-store"});if(!r.ok)throw new Error();questions=await r.json();init()}catch(e){$("#loading").textContent="Error al cargar la actividad. Comprueba que questions.json está en la misma carpeta."}}
 function init(){$("#loading").classList.add("hidden");if(mode==="evaluation"){$("#identityCard").classList.remove("hidden");$("#startBtn").addEventListener("click",startEvaluation)}else{$("#practiceIntro").classList.remove("hidden");$("#practiceStart").addEventListener("click",startQuiz)}$("#nextBtn").addEventListener("click",nextQuestion);$("#restartBtn").addEventListener("click",restart)}
-function startEvaluation(){
+async function startEvaluation(){
   const g=$("#group").value;
-  const result=window.ESPACIO6_validateStudent($("#studentCode").value,g);
+  const result=await window.ESPACIO6_validateStudent($("#studentCode").value,g);
   const msg=$("#identityMsg");
   msg.textContent="";
 

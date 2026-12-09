@@ -13,8 +13,8 @@ async function init(){
   $("#listenLimit").textContent=mode==="evaluation"?"Máximo 2 escuchas":"Escuchas libres";
   if(mode==="evaluation") $("#identity").classList.remove("hidden"); else startQuiz();
 }
-function startEvaluation(){
-  const result=window.ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);
+async function startEvaluation(){
+  const result=await window.ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);
   $("#identityMsg").textContent="";
   if(!result.ok){$("#identityMsg").textContent=result.error;return}
   studentCode=result.code; group=result.group;

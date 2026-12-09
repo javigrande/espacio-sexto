@@ -6,7 +6,7 @@ let T=[],mode="practice",idx=0,studentCode="",group="",started="",score=0,answer
 
 async function init(){T=await fetch("tasks.json").then(r=>r.json());mode=document.body.dataset.mode||"practice";buildPortal();if(mode==="evaluation")$("#identity").classList.remove("hidden");else beginVideo()}
 function buildPortal(){["ZERO FACTORY","POWER BUILDER","NUMBER TRANSFORMER","COSMIC NUMBERS","FINAL PORTAL"].forEach((n,i)=>{const d=document.createElement("div");d.className="portalPiece";d.id="portal"+(i+1);d.innerHTML=`<b>0${i+1}</b><small>${n}</small>`;$("#portal").appendChild(d)})}
-function startEvaluation(){const v=ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);$("#identityMsg").textContent="";if(!v.ok){$("#identityMsg").textContent=v.error;return}studentCode=v.code;group=v.group;$("#identity").classList.add("hidden");beginVideo()}
+async function startEvaluation(){const v=await ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);$("#identityMsg").textContent="";if(!v.ok){$("#identityMsg").textContent=v.error;return}studentCode=v.code;group=v.group;$("#identity").classList.add("hidden");beginVideo()}
 function beginVideo(){started=new Date().toISOString();$("#videoStage").classList.remove("hidden");loadYT()}
 function loadYT(){if(window.YT&&YT.Player){createPlayer();return}const tag=document.createElement("script");tag.src="https://www.youtube.com/iframe_api";document.head.appendChild(tag);window.onYouTubeIframeAPIReady=createPlayer}
 function createPlayer(){if(player)return;player=new YT.Player("ytplayer",{videoId:VIDEO_ID,playerVars:{rel:0,playsinline:1,modestbranding:1},events:{onStateChange:onPlayerState}});timer=setInterval(trackVideo,500)}

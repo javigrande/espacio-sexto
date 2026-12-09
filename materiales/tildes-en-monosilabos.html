@@ -46,7 +46,7 @@
     <div class="grid">
       <div class="card">
         <strong>Código personal</strong>
-        <input id="studentCode" autocomplete="off" placeholder="Ej.: 6A-K7P4"
+        <input id="studentCode" autocomplete="off" placeholder="Ej.: 6B-XXXXXXXXXXXX"
           style="width:100%;padding:11px;border-radius:10px;border:1px solid #343b58;background:#0c1121;color:#fff">
       </div>
       <div class="card">
@@ -56,7 +56,7 @@
           <option value="">Selecciona...</option>
           <option>6.º A</option>
           <option>6.º B</option>
-        </select>
+        <option value="6.º C">6.º C</option></select>
       </div>
     </div>
     <div id="loginFeedback" class="feedback"></div>
@@ -129,22 +129,9 @@ function recordEvent(type,payload={}){
 }
 
 async function beginTrackedGame(){
-  const code=document.getElementById("studentCode").value.trim().toUpperCase();
-  const group=document.getElementById("studentGroup").value;
-  const f=document.getElementById("loginFeedback");
-
-  if(code.length<4 || !group){
-    f.className="feedback bad";
-    f.textContent="Introduce tu código personal y selecciona tu grupo.";
-    return;
-  }
-
-  STUDENT={code,group};
-  STARTED_AT=nowIso();
-  EVENT_LOG=[];
-  recordEvent("login",{studentCode:code,group});
-  f.textContent="";
-  start();
+ const code=document.getElementById("studentCode").value.trim(),group=document.getElementById("studentGroup").value,f=document.getElementById("loginFeedback");
+ f.textContent="Comprobando…";
+ try{const r=await fetch(WORKER_URL+"/api/student/validate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({code,group})});const d=await r.json();if(!r.ok||!d.valid)throw Error(d.error||"Código o grupo incorrecto");STUDENT={code:d.code,group:d.group};STARTED_AT=nowIso();EVENT_LOG=[];recordEvent("login",{studentCode:d.code,group:d.group});f.textContent="";start();}catch(e){f.className="feedback bad";f.textContent=e.message;}
 }
 
 async function sendFinalAttempt(rank,accuracy){

@@ -45,8 +45,8 @@ function buildTabs(){
   });
 }
 
-function startEvaluation(){
-  const v = ESPACIO6_validateStudent($("#studentCode").value, $("#group").value);
+async function startEvaluation(){
+  const v = await ESPACIO6_validateStudent($("#studentCode").value, $("#group").value);
   $("#identityMsg").textContent="";
   if(!v.ok){ $("#identityMsg").textContent=v.error; return; }
   studentCode=v.code; group=v.group;

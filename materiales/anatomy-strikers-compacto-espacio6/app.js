@@ -16,7 +16,7 @@ async function init(){
 }
 function showIntro(){}
 function buildMissions(){["DEFENSA ÓSEA","ATAQUE MUSCULAR","PASE PERFECTO","ENTRENAMIENTO EXTREMO","SUPERTIRO ANATÓMICO"].forEach((n,i)=>{const d=document.createElement("div");d.className="mission";d.id="m"+(i+1);d.innerHTML=`<b>MISIÓN ${i+1}</b><br>${n}`;$("#missions").appendChild(d)})}
-function startEvaluation(){const v=ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);$("#identityMsg").textContent="";if(!v.ok){$("#identityMsg").textContent=v.error;return}studentCode=v.code;group=v.group;$("#identity").classList.add("hidden");start()}
+async function startEvaluation(){const v=await ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);$("#identityMsg").textContent="";if(!v.ok){$("#identityMsg").textContent=v.error;return}studentCode=v.code;group=v.group;$("#identity").classList.add("hidden");start()}
 function start(){started=new Date().toISOString();$("#game").classList.remove("hidden");render()}
 function render(){
  const t=T[idx],prev=idx?T[idx-1].m:null;state={};

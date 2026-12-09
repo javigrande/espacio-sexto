@@ -18,8 +18,8 @@ function buildMap(){
  const box=$("#map");
  names.forEach((n,i)=>{const d=document.createElement("div");d.className="node";d.id="node"+(i+1);d.innerHTML=`<b>0${i+1}</b><small>${n}</small>`;box.appendChild(d)});
 }
-function startEvaluation(){
- const v=ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);
+async function startEvaluation(){
+ const v=await ESPACIO6_validateStudent($("#studentCode").value,$("#group").value);
  $("#identityMsg").textContent="";
  if(!v.ok){$("#identityMsg").textContent=v.error;return}
  studentCode=v.code;group=v.group;$("#identity").classList.add("hidden");startGame();
