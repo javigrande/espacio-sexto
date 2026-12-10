@@ -1,6 +1,17 @@
 [
   {
     "descripcion": "",
+    "materia": "General",
+    "tiempo": "15 min",
+    "fecha": "2026-12-10",
+    "titulo": "OPERACION NAVIDAD 10 TRADICIONES ESCAPE ROOM Espacio6 · Práctica",
+    "tipo": "Repaso",
+    "icono": "🧪",
+    "archivo": "materiales/operacion-navidad-10-tradiciones/index.html",
+    "destacado": false
+  },
+  {
+    "descripcion": "",
     "materia": "Lengua",
     "tiempo": "15 min",
     "fecha": "2026-12-03",
