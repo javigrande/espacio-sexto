@@ -4,3 +4,13 @@
 
 /* Adaptación para dos equipos de tres */
 .slot-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:680px;margin:22px 0 12px}.slot-btn{min-height:64px;border:2px solid #b6a075;border-radius:14px;background:#142f3de6;color:#f8e6c6;font-weight:900;cursor:pointer;padding:12px;text-align:center}.slot-btn.active{background:#d6b36c;color:#182c32;border-color:#fff1b1}.slot-btn:focus-visible{outline:3px solid #fff}.team-grid{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:740px){.team-grid{grid-template-columns:1fr}.slot-switch{grid-template-columns:1fr}}
+
+/* Prólogos específicos: inmersión antes de cada enigma */
+.mission-prologue{background:linear-gradient(145deg,#193c49,#102335);border:1px solid #d5b37088;border-radius:20px;padding:20px 22px;margin:12px 0 23px;box-shadow:0 12px 35px #06141b65}
+.mission-prologue h2{font:800 clamp(22px,2.4vw,30px) Georgia,serif;color:#f6d79c;margin:8px 0 15px}
+.mission-prologue p{font-size:clamp(15px,1.35vw,17px);line-height:1.75;color:#edf2f2;margin:13px 0}
+.mission-prologue strong{font-size:12px;letter-spacing:.07em;color:#e8c77d}
+.mission-prologue .olvidador{border-left:3px solid #ca7a97;padding:12px 15px;background:#572b4666;border-radius:0 12px 12px 0}
+.mission-prologue .olvidador strong{color:#f3b2cc}
+.mission-question{padding:13px 15px;background:#e8d7ac;color:#253542;border-radius:12px;font-size:15px;line-height:1.5;margin-top:16px}
+@media (max-width:620px){.mission-prologue{padding:16px}.mission-prologue p{line-height:1.6}}

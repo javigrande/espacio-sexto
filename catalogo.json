@@ -1,6 +1,17 @@
 [
   {
     "descripcion": "",
+    "materia": "General",
+    "tiempo": "40 min",
+    "fecha": "2026-12-10",
+    "titulo": "OPERACION NAVIDAD",
+    "tipo": "Repaso",
+    "icono": "🧪",
+    "archivo": "materiales/operacion-navidad/index.html",
+    "destacado": false
+  },
+  {
+    "descripcion": "",
     "materia": "Lengua",
     "tiempo": "15 min",
     "fecha": "2026-12-03",
