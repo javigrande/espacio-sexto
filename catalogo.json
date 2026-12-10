@@ -19,7 +19,8 @@
     "tipo": "Repaso",
     "icono": "🧪",
     "archivo": "materiales/operacion-navidad-10-tradiciones/index.html",
-    "destacado": false
+    "destacado": false,
+    "visible": false
   },
   {
     "descripcion": "",
