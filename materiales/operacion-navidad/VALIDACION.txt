@@ -1,0 +1,34 @@
+VALIDACIÓN EJECUTADA · 10 de diciembre de 2026
+=============================================
+
+COMPROBACIONES REALES
+- node --check: app.js, missions.js y sw.js sin errores de sintaxis.
+- Navegador Chromium 144, prueba de UI mediante Playwright con contenido
+  de HTML/CSS/JavaScript inyectado (el entorno bloquea localhost/file://).
+- Se creó un equipo, se completó el enigma, investigación, localización,
+  minijuego y recuperación de la posta 01 usando controles visibles.
+- Se completaron las diez postas utilizando la interfaz y la lógica del
+  navegador (los datos correctos se aplicaron en los controles de cada reto).
+- Se comprobó el resultado tras cada una: 8, 16, ... 80 puntos.
+- Se completó el desafío final, tres pruebas de explicación y reflexión.
+- Se validaron diez respuestas por docente: resultado final 100/100.
+- Se abrió una misión ya finalizada: no se duplicaron puntos.
+- Se exportó un CSV y un diploma SVG (descargas aceptadas por el navegador).
+- Pasaporte: diez tradiciones desbloqueadas.
+- No se registraron excepciones JavaScript en estas pruebas.
+- Se comprobó ausencia de desbordamiento horizontal en portada, mapa
+  y misión, en 1440 px y 390 px de ancho.
+
+LIMITACIONES NO VERIFICADAS
+- Persistencia tras recargar en un origen HTTP real: el navegador de pruebas
+  bloquea localhost y file://. La lógica localStorage está implementada,
+  pero no se ha probado su persistencia al recargar en GitHub Pages.
+- El mapa provincial remoto requiere acceso a internet. En ausencia de
+  conexión, solo aparecen los marcadores geográficos y los nombres.
+- No se pudo verificar la instalación del Service Worker en un sitio HTTPS.
+- No se han probado físicamente todas las variantes de tablet/pizarra.
+- No se ha implementado sincronización entre dispositivos ni servidor.
+
+RECOMENDACIÓN
+Antes de la sesión, publica en GitHub Pages, abre una posta, recarga para
+comprobar la persistencia y prueba la exportación/importación del equipo.
