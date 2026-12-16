@@ -8,7 +8,8 @@
     "tipo": "Repaso",
     "icono": "🧪",
     "archivo": "materiales/reto-respiratorio/index.html",
-    "destacado": false
+    "destacado": false,
+    "visible": false
   },
   {
     "descripcion": "",
