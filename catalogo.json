@@ -1,17 +1,6 @@
 [
   {
     "descripcion": "",
-    "materia": "CCNN",
-    "tiempo": "15 min",
-    "fecha": "2026-12-16",
-    "titulo": "RETO RESPIRATORIO",
-    "tipo": "Repaso",
-    "icono": "🧪",
-    "archivo": "materiales/reto-respiratorio/index.html",
-    "destacado": false
-  },
-  {
-    "descripcion": "",
     "materia": "General",
     "tiempo": "40 min",
     "fecha": "2026-12-10",
