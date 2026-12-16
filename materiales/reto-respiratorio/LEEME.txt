@@ -1,12 +1,14 @@
-RETO RESPIRATORIO · ESPACIO 6.º
----------------------------------
-Actividad autónoma para GitHub Pages.
+RETO RESPIRATORIO V2 — Espacio 6.º
+=================================
+Incluye la nueva lámina anatómica con recuadros vacíos.
 
-1. Sube index.html y la carpeta assets al repositorio, conservando la estructura.
-2. Abre index.html en un navegador.
-3. Modos: arrastrar (también pulsar etiqueta y punto) y escribir.
-4. Usa "Comprobar respuestas", "Pista", "Reintentar" o "Ver soluciones".
-5. Los ocho marcadores vienen situados de forma orientativa. Si la posición no coincide exactamente con la lámina, usa "Ajuste docente" para arrastrarlos hasta su sitio. Esta personalización se guarda solo en el navegador.
-6. No necesita internet después de descargarse. No envía datos ni recoge identidades.
+La actividad ahora trabaja 9 elementos: fosas nasales, boca, laringe, pulmones, diafragma, faringe, tráquea, bronquios y bronquiolos.
 
-ESTRUCTURAS: fosas nasales, faringe, laringe, tráquea, bronquios, pulmones, bronquiolos y diafragma.
+Dos modos: colocar etiquetas arrastrando o mediante pulsaciones, y escribir.
+Se puede comprobar, recibir pistas, repetir y ver respuestas.
+Los números aparecen sobre los nueve recuadros.
+
+PUBLICACIÓN: sube index.html y la carpeta assets/ a GitHub Pages.
+No requiere servidor ni base de datos.
+
+Si alguno de los recuadros no coincide exactamente en tu dispositivo, activa el modo docente y ajusta los números mediante arrastre.
