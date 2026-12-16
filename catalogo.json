@@ -8,7 +8,8 @@
     "tipo": "Repaso",
     "icono": "🧪",
     "archivo": "materiales/comprension-oral-una-visita-al-museo/index.html",
-    "destacado": false
+    "destacado": false,
+    "visible": false
   },
   {
     "descripcion": "",
