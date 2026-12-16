@@ -1,0 +1,35 @@
+UNA VISITA AL MUSEO · EVALUACIÓN DE COMPRENSIÓN ORAL · ESPACIO 6.º
+================================================================
+
+PRUEBA
+- Evaluación individual de 15 preguntas escritas; 3 bloques de 5 preguntas.
+- Archivo MP3 incluido. Debe escucharse con atención antes y durante la prueba.
+- Se exige código de alumno y grupo validados mediante D1 para acceder.
+- Sin modo práctica ni pistas durante el examen.
+- Se puede navegar y revisar respuestas ANTES de entregarlas.
+- Al entregar, se envían las 15 respuestas a D1, con marca de corrección manual.
+- No se permite reiniciar una entrega desde el informe final de esa sesión.
+
+CORRECCIÓN DOCENTE
+- Cada pregunta: 0 = no demuestra comprensión, 1 = respuesta parcialmente correcta,
+  2 = respuesta precisa, fiel al audio y justificada cuando proceda.
+- Total máximo = 30 puntos. Nota / 10 = puntuación total dividida entre 3.
+- Las 15 rúbricas se envían en los eventos de evaluación a D1.
+- No se publica nota provisional como nota definitiva: el valor 0 en el envío
+  representa puntuación automática (ninguna pregunta se autocorrige).
+
+IMPORTANTE: FIDELIDAD AL AUDIO
+- No se ha podido obtener una transcripción verificada del MP3 facilitado.
+- El cuestionario usa preguntas abiertas que requieren escuchar el audio y cotejarlo.
+- Revisar su adecuación al relato exacto y calificar con ayuda del MP3 antes de usar
+  las notas para evaluación oficial.
+- Criterios de observación del área: comprensión del sentido global y detalles explícitos;
+  identificación de relaciones; inferencia fundamentada; valoración del mensaje oral.
+
+PUBLICACIÓN
+- Subir íntegramente el contenido del ZIP a una carpeta de GitHub Pages.
+- No cambiar la ruta relativa assets/una-visita-al-museo.mp3.
+- Requiere conexión a D1 para validar alumnos y enviar resultados.
+- La lógica de envío conserva el formato y el endpoint de la actividad Superperros.
+- Verificar la recepción con un intento de prueba usando código autorizado antes
+  del examen real. No se ha ejecutado un envío real al servidor D1.

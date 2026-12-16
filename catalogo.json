@@ -5,6 +5,17 @@
     "tiempo": "15 min",
     "fecha": "2026-12-16",
     "titulo": "COMPRENSION ORAL UNA VISITA AL MUSEO",
+    "tipo": "Evaluación",
+    "icono": "🎯",
+    "archivo": "materiales/comprension-oral-una-visita-al-museo-evaluacion/evaluacion.html",
+    "destacado": false
+  },
+  {
+    "descripcion": "",
+    "materia": "Lengua",
+    "tiempo": "15 min",
+    "fecha": "2026-12-16",
+    "titulo": "COMPRENSION ORAL UNA VISITA AL MUSEO",
     "tipo": "Repaso",
     "icono": "🧪",
     "archivo": "materiales/comprension-oral-una-visita-al-museo/index.html",
