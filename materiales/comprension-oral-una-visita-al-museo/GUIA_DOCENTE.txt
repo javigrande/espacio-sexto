@@ -1,0 +1,36 @@
+UNA VISITA AL MUSEO · COMPRENSIÓN ORAL · ESPACIO 6.º
+===================================================
+
+USO
+- Subir la carpeta completa a GitHub Pages; abrir index.html.
+- Archivo de audio aportado: UNA VISITA AL MUSEO.mp3 (3:58).
+- 15 preguntas divididas en 3 niveles: literal, conexiones/inferencias y reflexión.
+- En evaluación, se valida el código de alumno en el mismo D1 que Superperros.
+- En práctica, la actividad puede utilizarse sin conexión con D1.
+- La alumna o alumno puede navegar, corregir y enviar.
+- Se pueden imprimir o exportar las respuestas.
+
+AVISO SOBRE LA FIDELIDAD AL AUDIO
+No se obtuvo una transcripción verificable del contenido del MP3 en el entorno de creación.
+Por esta razón NO se han inventado hechos o nombres ni opciones de respuesta con una clave posiblemente falsa.
+Las quince actividades están expresadas como preguntas abiertas que exigen fundamentar las
+respuestas en la grabación. Es recomendable que el docente las repase escuchando el audio
+antes de evaluar, y ajuste o elimine las que no correspondan.
+
+CORRECCIÓN
+- Las 15 preguntas se envían como abiertas; NO hay nota automática.
+- En el panel docente D1 deben revisarse las respuestas del intento.
+- Cada pregunta tiene 2 puntos orientativos (2 correcto y fundamentado / 1 parcial / 0 no demostrado).
+- Para transformar a nota sobre 10: suma de 0 a 30 / 3.
+- El programa envía eventos manualReview=true, manualPending=15, manualPendingPoints=10,
+  autoScoreMax=0, score10 provisional 0. No representa nota real hasta revisión.
+- Algunas configuraciones de panel D1 pueden requerir adaptar la escala manual; revisar antes de usarlo con alumnos.
+
+CRITERIOS DIDÁCTICOS
+- 2.1 Comprender el sentido de textos orales: identificar la idea principal y datos explícitos.
+- 2.2 Valorar e interpretar mensajes orales: relacionar, inferir, justificar y diferenciar hechos y valoraciones.
+- La evaluación combina exactitud respecto a la grabación, justificación y claridad de expresión.
+
+ARCHIVOS
+index.html, styles.css, app.js, questions.json, assets/una-visita-al-museo.mp3.
+Rutas relativas, sin framework ni compilación.
